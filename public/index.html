@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>quackchat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Join screen -->
+  <div id="join-screen">
+    <div class="join-card">
+      <h1>quackchat</h1>
+      <form id="join-form">
+        <input
+          id="name-input"
+          type="text"
+          placeholder="Enter your display name"
+          maxlength="32"
+          autocomplete="off"
+          required
+        />
+        <button type="submit">Join</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Chat screen -->
+  <div id="chat-screen" class="hidden">
+    <aside id="sidebar">
+      <h2>Online Users</h2>
+      <ul id="user-list"></ul>
+      <p id="sidebar-brand">quackchat</p>
+    </aside>
+
+    <main id="chat-main">
+      <div id="message-log"></div>
+      <form id="message-form">
+        <input
+          id="message-input"
+          type="text"
+          placeholder="Type a message…"
+          maxlength="1000"
+          autocomplete="off"
+        />
+        <button type="submit">Send</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
